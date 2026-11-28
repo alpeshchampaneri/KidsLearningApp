@@ -1,11 +1,11 @@
 {
-    "name": "kidsapp_flutter",
-    "short_name": "kidsapp_flutter",
+    "name": "Kids Learning App",
+    "short_name": "Kids Learning App",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#161A25",
+    "theme_color": "#161A25",
+    "description": "Kids Learning App for learning A-Z alphabets, 1-10 numbers, phonics, spelling, and educational memory games.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
